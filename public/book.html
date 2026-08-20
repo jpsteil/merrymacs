@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Stay | Merry Mac's Campground</title>
+    <meta name="description" content="Reserve your campsite, cabin, or yurt at Merry Mac's Campground. Book online or call us today!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Satisfy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Merry Mac's Campground" class="logo-img">
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="accommodations.html">Accommodations</a></li>
+                <li><a href="amenities.html">Amenities</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="book.html" class="btn btn-primary active">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header" style="background-image: url('images/hero-camping.jpg');">
+            <div class="page-header-overlay"></div>
+            <div class="container">
+                <h1>Book Your Stay</h1>
+                <p>Reserve your perfect camping experience at Merry Mac's</p>
+            </div>
+        </section>
+
+        <section class="booking-section content-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Choose Your Accommodation</h2>
+                    <p>Select from RV sites, cozy cabins, unique yurts, or traditional tent camping</p>
+                </div>
+                <div class="booking-grid">
+                    <div class="booking-card">
+                        <div class="booking-card-image" style="background-image: url('images/rv-camping.jpg');"></div>
+                        <div class="booking-card-content">
+                            <h3>RV & Camper Sites</h3>
+                            <p>Full hookups with water, electric (30/50 amp), and sewer. Pull-through and back-in options available.</p>
+                            <div class="price">From $45/night</div>
+                            <a href="#booking-form" class="btn btn-primary">Select Dates</a>
+                        </div>
+                    </div>
+                    <div class="booking-card">
+                        <div class="booking-card-image" style="background-image: url('images/cabin-cozy.jpg');"></div>
+                        <div class="booking-card-content">
+                            <h3>Cabins & Cottages</h3>
+                            <p>Fully furnished cabins with A/C, heat, kitchenette, and private bathroom. Sleep up to 10 guests.</p>
+                            <div class="price">From $125/night</div>
+                            <a href="#booking-form" class="btn btn-primary">Select Dates</a>
+                        </div>
+                    </div>
+                    <div class="booking-card">
+                        <div class="booking-card-image" style="background-image: url('images/yurt.jpg');"></div>
+                        <div class="booking-card-content">
+                            <h3>Yurts</h3>
+                            <p>Unique glamping experience in our circular yurts with comfortable beds and electric. Near bathhouse.</p>
+                            <div class="price">From $85/night</div>
+                            <a href="#booking-form" class="btn btn-primary">Select Dates</a>
+                        </div>
+                    </div>
+                    <div class="booking-card">
+                        <div class="booking-card-image" style="background-image: url('images/campfire.jpg');"></div>
+                        <div class="booking-card-content">
+                            <h3>Tent Sites</h3>
+                            <p>Classic camping experience with fire ring, picnic table, and access to modern bathhouse facilities.</p>
+                            <div class="price">From $35/night</div>
+                            <a href="#booking-form" class="btn btn-primary">Select Dates</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section" id="booking-form">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Reservation Information</h3>
+                        <div class="contact-details">
+                            <p>
+                                <span class="icon">📅</span>
+                                <span>
+                                    <strong>Check-in Time</strong><br>
+                                    3:00 PM (flexible for early arrivals when available)
+                                </span>
+                            </p>
+                            <p>
+                                <span class="icon">🚪</span>
+                                <span>
+                                    <strong>Check-out Time</strong><br>
+                                    11:00 AM
+                                </span>
+                            </p>
+                            <p>
+                                <span class="icon">📞</span>
+                                <span>
+                                    <strong>Call to Book</strong><br>
+                                    <a href="tel:+16084932367">(608) 493-2367</a>
+                                </span>
+                            </p>
+                        </div>
+
+                        <h3 style="margin-top: 30px;">Policies</h3>
+                        <ul class="feature-list">
+                            <li>2-night minimum on weekends (May-Sept)</li>
+                            <li>3-night minimum on holiday weekends</li>
+                            <li>Deposits required for all reservations</li>
+                            <li>Cancellation: Full refund 14+ days out</li>
+                            <li>Pets welcome (on leash, cleaned up after)</li>
+                            <li>Quiet hours: 10 PM - 8 AM</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-form">
+                        <h3 style="color: var(--color-primary); margin-bottom: 20px;">Request a Reservation</h3>
+                        <form id="bookingForm" action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="accommodation">Accommodation Type *</label>
+                                <select id="accommodation" name="accommodation" required>
+                                    <option value="">Select type...</option>
+                                    <option value="rv-full">RV Site - Full Hookup</option>
+                                    <option value="rv-partial">RV Site - Partial Hookup</option>
+                                    <option value="cabin">Cabin</option>
+                                    <option value="yurt">Yurt</option>
+                                    <option value="tent">Tent Site</option>
+                                </select>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                                <div class="form-group">
+                                    <label for="checkin">Check-in Date *</label>
+                                    <input type="date" id="checkin" name="checkin" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="checkout">Check-out Date *</label>
+                                    <input type="date" id="checkout" name="checkout" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <select id="guests" name="guests">
+                                    <option value="2">2 guests</option>
+                                    <option value="3">3 guests</option>
+                                    <option value="4">4 guests</option>
+                                    <option value="5">5 guests</option>
+                                    <option value="6">6 guests</option>
+                                    <option value="7+">7+ guests</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="notes">Special Requests</label>
+                                <textarea id="notes" name="notes" rows="3" placeholder="Pets, specific site requests, accessibility needs, etc."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Reservation Request</button>
+                        </form>
+                        <p style="margin-top: 15px; font-size: 0.9rem; color: var(--color-text-light); text-align: center;">
+                            We'll confirm availability and contact you within 24 hours.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2>What's Included</h2>
+                    <p>Every stay at Merry Mac's includes access to all our amenities</p>
+                </div>
+                <div class="amenity-grid">
+                    <div class="amenity-item">
+                        <div class="amenity-icon">🏊</div>
+                        <div>
+                            <h3>Swimming Pool & Pond</h3>
+                            <p>Access to our new pool and swimming pond with beach and water inflatables.</p>
+                        </div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon">⛳</div>
+                        <div>
+                            <h3>Mini Golf</h3>
+                            <p>Unlimited free mini-golf for all registered guests.</p>
+                        </div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon">🦘</div>
+                        <div>
+                            <h3>Jumping Pillow</h3>
+                            <p>Free access to our giant jumping pillow — a family favorite!</p>
+                        </div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon">🏐</div>
+                        <div>
+                            <h3>Sports & Recreation</h3>
+                            <p>Volleyball, basketball, playground, and more.</p>
+                        </div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon">📶</div>
+                        <div>
+                            <h3>WiFi Access</h3>
+                            <p>Complimentary WiFi throughout the campground.</p>
+                        </div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon">🚿</div>
+                        <div>
+                            <h3>Modern Bathhouses</h3>
+                            <p>Clean facilities with hot showers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Merry Mac's Campground" class="footer-logo">
+                    <p class="tagline">A Lifetime of Memories</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/Merry-Macs-Campground" aria-label="Facebook" target="_blank">
+                            <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="https://instagram.com/merry_macs_campground" aria-label="Instagram" target="_blank">
+                            <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="accommodations.html">Accommodations</a></li>
+                        <li><a href="amenities.html">Amenities</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="accommodations.html#seasonal">Seasonal Sites</a></li>
+                        <li><a href="amenities.html#golf-carts">Golf Cart Policies</a></li>
+                        <li><a href="book.html">Book Online</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>E12995 Halweg Rd<br>Merrimac, WI 53561</p>
+                    <p><a href="tel:+16084932367">(608) 493-2367</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Merry Mac's Campground. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
